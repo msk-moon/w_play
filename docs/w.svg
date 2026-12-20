@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 104" aria-hidden="true">
+<path d="M45 3L86 16V62Q86 78 45 101Q4 78 4 62V16Z" fill="#092043" stroke="#06182d" stroke-width="4"/>
+<path d="M45 7L82 19V62Q82 76 45 96Q8 76 8 62V19Z" fill="#103465" stroke="#ffda70" stroke-width="4"/>
+<path fill="#205490" d="M12 22L45 11V90Q12 73 12 61Z"/>
+<text x="45" y="35" text-anchor="middle" fill="white" font-family="Arial" font-weight="bold" font-size="13">DOUBLE</text>
+<path d="M15 41H27L34 66L41 41H50L57 66L64 41H76L64 78H51L45 58L39 78H27Z" fill="#ffd442" stroke="#071933" stroke-width="2"/></svg>
