@@ -1,6 +1,8 @@
 # W 그룹 회사 놀이
 
-**[W 다운로드 및 설치 안내](https://msk-moon.github.io/w_play/)** · [Android APK 직접 받기](https://github.com/msk-moon/w_play/releases/download/v1.4.0/W-1.4.0.apk)
+**[W 다운로드 및 설치 안내](https://msk-moon.github.io/w_play/)** · [Android APK 직접 받기](https://github.com/msk-moon/w_play/releases/download/v1.5.0/W-1.5.0.apk)
+
+**1.4.0 이하라면 기존 앱을 삭제하지 말고 이번 한 번은 위 APK를 직접 설치해 주세요.** 1.5.0부터는 앱 안에서 새 버전을 내려받고 파일과 서명을 확인한 뒤 안드로이드 설치 화면을 열 수 있어요.
 
 사진과 별명으로 사원증을 만들고, 출근한 뒤 미션을 골라 보세요. 승인받은 미션의 포인트로 놀이 쿠폰을 교환할 수 있어요.
 
