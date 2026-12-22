@@ -1,11 +1,12 @@
 # W 그룹 회사 놀이
 
-**[W 다운로드 및 설치 안내](https://msk-moon.github.io/w_play/)** · [Android APK 직접 받기](https://github.com/msk-moon/w_play/releases/download/v1.3.0/W-1.3.0.apk)
+**[W 다운로드 및 설치 안내](https://msk-moon.github.io/w_play/)** · [Android APK 직접 받기](https://github.com/msk-moon/w_play/releases/download/v1.4.0/W-1.4.0.apk)
 
 사진과 별명으로 사원증을 만들고, 출근한 뒤 미션을 골라 보세요. 승인받은 미션의 포인트로 놀이 쿠폰을 교환할 수 있어요.
 
 - Android 8.0 이상에서 보호자와 함께 설치해 주세요. 이전 GitHub 버전은 삭제하지 않고 업데이트할 수 있어요.
-- 사진은 기기에만 저장됩니다. 인터넷 채팅은 아직 사용할 수 없어요.
+- 둘 다 1.4.0 이상으로 업데이트하고 채팅 탭을 열어 주세요. 한 사람이 채팅방을 만들고 다른 사람이 16자리 초대 코드를 입력하면 대화할 수 있어요.
+- 초대 코드는 아는 친구 한 명에게만 보내세요. 대화에 별명이 표시되고 사원증 사진은 전송되지 않아요. 방을 나가면 내 채팅 기록이 사라져요.
 - 카드와 쿠폰은 회사 놀이용이며 실제 결제나 출입에는 사용할 수 없어요.
 
 [모든 버전 보기](https://github.com/msk-moon/w_play/releases)
