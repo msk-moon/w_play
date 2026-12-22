@@ -1,8 +1,10 @@
 # W 그룹 회사 놀이
 
-**[W 다운로드 및 설치 안내](https://msk-moon.github.io/w_play/)** · [Android APK 직접 받기](https://github.com/msk-moon/w_play/releases/download/v1.6.0/W-1.6.0.apk)
+**[W 다운로드 및 설치 안내](https://msk-moon.github.io/w_play/)** · [Android APK 직접 받기](https://github.com/msk-moon/w_play/releases/download/v1.7.0/W-1.7.0.apk)
 
 **1.4.0 이하라면 기존 앱을 삭제하지 말고 이번 한 번은 위 APK를 직접 설치해 주세요.** 1.5.0부터는 앱 안에서 새 버전을 내려받고 파일과 서명을 확인한 뒤 안드로이드 설치 화면을 열 수 있어요.
+
+**W 펫** · 발바닥 버튼에서 로봇, 고양이, 강아지를 골라 보세요. W 안에서는 추가 권한 없이 사용할 수 있어요. 홈 화면 산책은 보호자와 함께 다른 앱 위에 표시 권한을 허용한 뒤 이용하세요. 펫을 길게 누르면 꺼져요.
 
 사진과 별명으로 사원증을 만들고, 출근한 뒤 미션을 골라 보세요. 승인받은 미션의 포인트로 놀이 쿠폰을 교환할 수 있어요.
 
